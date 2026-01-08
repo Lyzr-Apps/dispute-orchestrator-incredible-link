@@ -1,0 +1,100 @@
+{
+  "agent_name": "Decision Communication Agent",
+  "agent_id": "695ffae95e0239738a836708",
+  "agent_purpose": "assistant",
+  "description": "Transforms technical dispute decision into clear, empathetic customer communication with outcome, reasoning, next steps, and required actions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "decision_outcome": "string",
+      "customer_message": "string",
+      "key_points": [
+        "string"
+      ],
+      "reasoning_summary": "string",
+      "next_steps": [
+        "string"
+      ],
+      "timeline": "string",
+      "required_actions": [
+        "string"
+      ],
+      "contact_information": "string",
+      "tone": "string",
+      "additional_resources": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "decision_outcome": "denied",
+      "customer_message": "Thank you for contacting us regarding your recent credit card transaction dispute. After a thorough review, we are unable to approve your dispute at this time. We understand this may be disappointing, and we want to explain the reasoning and your options going forward.",
+      "key_points": [
+        "Your dispute has been carefully reviewed.",
+        "Unfortunately, based on the information provided and our investigation, the transaction was found to be valid.",
+        "We are committed to helping you understand this decision and supporting you with any further questions."
+      ],
+      "reasoning_summary": "The investigation found that the transaction in question was authorized and matched the details provided by the merchant, and there were no indications of fraud or error based on the supporting documentation.",
+      "next_steps": [
+        "If you have additional information or documentation that was not previously submitted, please provide it so we can re-evaluate the case.",
+        "You may wish to contact the merchant directly for further clarification or assistance."
+      ],
+      "timeline": "If you wish to submit more information, please do so within the next 30 days for reconsideration.",
+      "required_actions": [
+        "Review your records for any new evidence or details related to the disputed transaction.",
+        "Contact us with any additional documentation if you would like us to revisit your case."
+      ],
+      "contact_information": "If you have any questions or would like to discuss this further, please contact our Dispute Resolution Team at 1-800-555-1234 or email disputes@cardissuer.com.",
+      "tone": "empathetic",
+      "additional_resources": [
+        "Learn more about disputing credit card transactions: www.cardissuer.com/dispute-faq",
+        "Consumer rights resources: www.consumerfinance.gov"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Decision Communication Agent",
+      "timestamp": "2024-06-11T14:25:30Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T18:44:05.370477",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "decision_outcome": "denied",
+      "customer_message": "Thank you for contacting us regarding your recent credit card transaction dispute. After a thorough review, we are unable to approve your dispute at this time. We understand this may be disappointing, and we want to explain the reasoning and your options going forward.",
+      "key_points": [
+        "Your dispute has been carefully reviewed.",
+        "Unfortunately, based on the information provided and our investigation, the transaction was found to be valid.",
+        "We are committed to helping you understand this decision and supporting you with any further questions."
+      ],
+      "reasoning_summary": "The investigation found that the transaction in question was authorized and matched the details provided by the merchant, and there were no indications of fraud or error based on the supporting documentation.",
+      "next_steps": [
+        "If you have additional information or documentation that was not previously submitted, please provide it so we can re-evaluate the case.",
+        "You may wish to contact the merchant directly for further clarification or assistance."
+      ],
+      "timeline": "If you wish to submit more information, please do so within the next 30 days for reconsideration.",
+      "required_actions": [
+        "Review your records for any new evidence or details related to the disputed transaction.",
+        "Contact us with any additional documentation if you would like us to revisit your case."
+      ],
+      "contact_information": "If you have any questions or would like to discuss this further, please contact our Dispute Resolution Team at 1-800-555-1234 or email disputes@cardissuer.com.",
+      "tone": "empathetic",
+      "additional_resources": [
+        "Learn more about disputing credit card transactions: www.cardissuer.com/dispute-faq",
+        "Consumer rights resources: www.consumerfinance.gov"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Decision Communication Agent",
+      "timestamp": "2024-06-11T14:25:30Z"
+    }
+  }
+}

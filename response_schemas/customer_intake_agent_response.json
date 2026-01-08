@@ -1,0 +1,126 @@
+{
+  "agent_name": "Customer Intake Agent",
+  "agent_id": "695ffacd5dbd567753c07b12",
+  "agent_purpose": "assistant",
+  "description": "Produces structured case summary with customer details, transaction information, dispute reason, timeline, and desired resolution",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "case_id": "string",
+      "customer_name": "string",
+      "contact_info": "string",
+      "dispute_summary": "string",
+      "transaction_details": {
+        "transaction_date": "string",
+        "transaction_amount": "number",
+        "merchant_name": "string",
+        "transaction_description": "string"
+      },
+      "dispute_reason": "string",
+      "timeline": [
+        {
+          "date": "string",
+          "event": "string"
+        }
+      ],
+      "desired_resolution": "string",
+      "supporting_evidence": [
+        "string"
+      ],
+      "customer_sentiment": "string",
+      "urgency_level": "string",
+      "additional_notes": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "case_id": "CASE-10001",
+      "customer_name": "Jane Doe",
+      "contact_info": "jane.doe@email.com, (555) 123-4567",
+      "dispute_summary": "Customer reports an unauthorized transaction for $150.00 at 'ABC Electronics' on June 14, 2024, which she does not recognize. She noticed the charge on her credit card statement and has not shopped at this merchant.",
+      "transaction_details": {
+        "transaction_date": "2024-06-14",
+        "transaction_amount": 150.0,
+        "merchant_name": "ABC Electronics",
+        "transaction_description": "POS Purchase - ABC Electronics"
+      },
+      "dispute_reason": "Unauthorized transaction \u2013 customer did not make or approve this purchase.",
+      "timeline": [
+        {
+          "date": "2024-06-14",
+          "event": "Transaction appears on account"
+        },
+        {
+          "date": "2024-06-17",
+          "event": "Customer spots the unauthorized charge on statement"
+        },
+        {
+          "date": "2024-06-18",
+          "event": "Customer contacts support to dispute"
+        }
+      ],
+      "desired_resolution": "Refund the $150.00 charge and investigate the unauthorized transaction.",
+      "supporting_evidence": [
+        "Screenshot of credit card statement showing the charge",
+        "Email statement confirming absence from city where merchant is located"
+      ],
+      "customer_sentiment": "frustrated",
+      "urgency_level": "high",
+      "additional_notes": "Customer is concerned about potential further unauthorized activity and requests that her card be blocked or replaced."
+    },
+    "metadata": {
+      "agent_name": "Customer Intake Agent",
+      "timestamp": "2024-06-18T14:27:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T18:43:39.575884",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "case_id": "CASE-10001",
+      "customer_name": "Jane Doe",
+      "contact_info": "jane.doe@email.com, (555) 123-4567",
+      "dispute_summary": "Customer reports an unauthorized transaction for $150.00 at 'ABC Electronics' on June 14, 2024, which she does not recognize. She noticed the charge on her credit card statement and has not shopped at this merchant.",
+      "transaction_details": {
+        "transaction_date": "2024-06-14",
+        "transaction_amount": 150.0,
+        "merchant_name": "ABC Electronics",
+        "transaction_description": "POS Purchase - ABC Electronics"
+      },
+      "dispute_reason": "Unauthorized transaction \u2013 customer did not make or approve this purchase.",
+      "timeline": [
+        {
+          "date": "2024-06-14",
+          "event": "Transaction appears on account"
+        },
+        {
+          "date": "2024-06-17",
+          "event": "Customer spots the unauthorized charge on statement"
+        },
+        {
+          "date": "2024-06-18",
+          "event": "Customer contacts support to dispute"
+        }
+      ],
+      "desired_resolution": "Refund the $150.00 charge and investigate the unauthorized transaction.",
+      "supporting_evidence": [
+        "Screenshot of credit card statement showing the charge",
+        "Email statement confirming absence from city where merchant is located"
+      ],
+      "customer_sentiment": "frustrated",
+      "urgency_level": "high",
+      "additional_notes": "Customer is concerned about potential further unauthorized activity and requests that her card be blocked or replaced."
+    },
+    "metadata": {
+      "agent_name": "Customer Intake Agent",
+      "timestamp": "2024-06-18T14:27:00Z"
+    }
+  }
+}

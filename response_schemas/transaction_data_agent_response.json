@@ -1,0 +1,54 @@
+{
+  "agent_name": "Transaction Data Agent",
+  "agent_id": "695ffa7b5e0239738a8366ff",
+  "agent_purpose": "parser",
+  "description": "Retrieves structured transaction evidence including amounts, dates, merchant details, and historical patterns from SQL database",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "extracted_items": [
+        {
+          "name": "string",
+          "value": "any",
+          "confidence": "number (0-1)"
+        }
+      ],
+      "total_count": "number",
+      "raw_text_processed": "boolean",
+      "parsing_notes": "string (optional)"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "extracted_items": [
+        {
+          "name": "Title",
+          "value": "Document Title",
+          "confidence": 0.95
+        },
+        {
+          "name": "Date",
+          "value": "2025-01-15",
+          "confidence": 0.9
+        }
+      ],
+      "total_count": 2,
+      "raw_text_processed": true,
+      "parsing_notes": "Successfully extracted key fields"
+    },
+    "metadata": {
+      "agent_name": "Transaction Data Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Parse this sample text for testing",
+  "raw_test_response": "Thank you for your request. However, I need additional context or a specific case summary related to a credit card transaction dispute in order to proceed. Please provide transaction details (such as amount, date, merchant, or card information) or clarify your intent for testing.",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}

@@ -1,0 +1,68 @@
+{
+  "agent_name": "SOP Compliance Agent",
+  "agent_id": "695ffa945e0239738a836700",
+  "agent_purpose": "analyzer",
+  "description": "Returns compliance assessment with applicable policies, eligibility criteria, approval thresholds, and SOP references",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "compliance_status": "string",
+      "applicable_policies": [
+        "any"
+      ],
+      "eligibility_criteria": [
+        "any"
+      ],
+      "approval_thresholds": {},
+      "required_documentation": [
+        "any"
+      ],
+      "recommendation": "string",
+      "reasoning": "string",
+      "sop_references": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "compliance_status": "requires_review",
+      "applicable_policies": [],
+      "eligibility_criteria": [],
+      "approval_thresholds": {},
+      "required_documentation": [],
+      "recommendation": "request_additional_info",
+      "reasoning": "No specific case details or transaction evidence were provided. Please supply transaction information or dispute case data for analysis.",
+      "sop_references": []
+    },
+    "metadata": {
+      "agent_name": "SOP Compliance Agent",
+      "timestamp": "2024-06-15T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-08T18:42:37.833358",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "compliance_status": "requires_review",
+      "applicable_policies": [],
+      "eligibility_criteria": [],
+      "approval_thresholds": {},
+      "required_documentation": [],
+      "recommendation": "request_additional_info",
+      "reasoning": "No specific case details or transaction evidence were provided. Please supply transaction information or dispute case data for analysis.",
+      "sop_references": []
+    },
+    "metadata": {
+      "agent_name": "SOP Compliance Agent",
+      "timestamp": "2024-06-15T12:00:00Z"
+    }
+  }
+}
